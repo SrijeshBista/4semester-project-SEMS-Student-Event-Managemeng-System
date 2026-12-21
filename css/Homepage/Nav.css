@@ -7,6 +7,55 @@ header {
   /* padding: 10px 0; */
 }
 /* nav main  */
+
+/* Profile Dropdown */
+
+.profile-menu {
+  position: relative;
+  display: inline-block;
+}
+
+.profile-menu summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  list-style: none;
+  /* color: white; */
+  font-weight: 600;
+}
+
+.profile-menu summary::-webkit-details-marker {
+  display: none;
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: 40px;
+  right: 0;
+  width: 190px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  overflow: hidden;
+}
+
+.profile-dropdown a {
+  display: block;
+  padding: 12px 15px;
+  color: #222;
+  text-decoration: none;
+}
+
+.profile-dropdown a:hover {
+  background: #f1f1f1;
+}
+
+.profile-dropdown a i {
+  margin-right: 8px;
+}
+
 nav {
   display: flex;
   justify-content: space-between;
@@ -79,6 +128,8 @@ nav {
     }
   }
 }
+
+
 
 /* responsive nav  */
 /* tablet responsive (576px - 900px)  */

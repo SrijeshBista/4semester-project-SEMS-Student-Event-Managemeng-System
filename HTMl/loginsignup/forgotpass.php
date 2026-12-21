@@ -15,7 +15,7 @@
   <body>
     <!-- Back Button -->
 
-    <a href="../loginsignup/Adminlogin.html" class="back-home">
+    <a href="../loginsignup/Adminlogin.php" class="back-home">
       <i class="fa-solid fa-arrow-left"></i>
 
       Back to Login
@@ -53,7 +53,7 @@
             <div class="login-link">
               Remember your password?
 
-              <a href="../loginsignup/Adminlogin.html"> Login Here </a>
+              <a href="../loginsignup/Adminlogin.php"> Login Here </a>
             </div>
           </div>
         </div>

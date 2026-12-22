@@ -1,6 +1,7 @@
 
 <?php
-session_start();
+// Start session using the shared session configuration
+require_once __DIR__ . "/session.php";
 
 require_once __DIR__ . "/config/database.php";
 
@@ -44,7 +45,7 @@ if ($user && password_verify($password, $user["password"])) {
         exit();
     }
 
-    // Create secure session
+    // Regenerate session ID for security
     session_regenerate_id(true);
 
     $_SESSION["user_id"] = $user["id"];
@@ -54,7 +55,7 @@ if ($user && password_verify($password, $user["password"])) {
 
     mysqli_stmt_close($stmt);
 
-    // Go to dashboard
+    // Return to homepage
     header("Location: ../html/Homepage.php");
     exit();
 

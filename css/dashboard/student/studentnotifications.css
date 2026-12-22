@@ -65,3 +65,205 @@
     font-size: 18px;
   }
 }
+
+
+
+
+/* view all notification  */
+
+/* ==================================
+   ALL STUDENT NOTIFICATIONS
+================================== */
+
+.all-notifications {
+    padding: 30px;
+}
+
+/* Header */
+
+.notifications-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.notifications-header h2 {
+    font-size: 26px;
+    margin-bottom: 8px;
+}
+
+.notifications-header p {
+    font-size: 14px;
+    color: #777;
+}
+
+/* Back Button */
+
+.back-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    background: #fff;
+    color: #333;
+    text-decoration: none;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.back-button:hover {
+    background: #f1f5f9;
+}
+
+/* Notification List */
+
+.all-notification-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Notification Card */
+
+.all-notification-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    padding: 22px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+    transition: 0.3s ease;
+    position: relative;
+}
+
+.all-notification-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Notification Icons */
+
+.all-notification-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+}
+
+.blue {
+    background: #dbeafe;
+    color: #2563eb;
+}
+
+.green {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.orange {
+    background: #ffedd5;
+    color: #ea580c;
+}
+
+.purple {
+    background: #f3e8ff;
+    color: #9333ea;
+}
+
+.red {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+/* Notification Content */
+
+.all-notification-content {
+    flex: 1;
+}
+
+.all-notification-content h4 {
+    font-size: 16px;
+    margin-bottom: 7px;
+}
+
+.all-notification-content p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.all-notification-content span {
+    font-size: 12px;
+    color: #999;
+}
+
+.all-notification-content span i {
+    margin-right: 5px;
+}
+
+/* Unread Indicator */
+
+.notification-dot {
+    width: 9px;
+    height: 9px;
+    background: #2563eb;
+    border-radius: 50%;
+    margin-top: 7px;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .all-notifications {
+        padding: 20px;
+    }
+
+    .notifications-header {
+        align-items: flex-start;
+    }
+
+    .notifications-header h2 {
+        font-size: 23px;
+    }
+
+    .all-notification-card {
+        padding: 17px;
+        gap: 12px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .all-notifications {
+        padding: 15px;
+    }
+
+    .notifications-header {
+        flex-direction: column;
+    }
+
+    .all-notification-card {
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .all-notification-icon {
+        width: 40px;
+        height: 40px;
+        min-width: 40px;
+        font-size: 17px;
+    }
+
+}

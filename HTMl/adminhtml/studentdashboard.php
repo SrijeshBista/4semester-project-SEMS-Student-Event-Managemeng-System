@@ -132,6 +132,13 @@ $studentEmail = htmlspecialchars($_SESSION["email"] ?? "");
                     </a>
                 </li>
 
+                 <li>
+                    <a href="./student/eventhistory.php">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                        Event History
+                    </a>
+                </li>
+
                 <li>
                     <a href="./student/profile.php">
                         <i class="fa-solid fa-user"></i>

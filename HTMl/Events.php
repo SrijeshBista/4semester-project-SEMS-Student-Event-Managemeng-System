@@ -1,4 +1,7 @@
 
+<?php
+require_once __DIR__ . "/../PHP/session.php";
+?>
 <!doctype html>
 <html lang="en">
 <head>
@@ -13,8 +16,13 @@
 
 <header>
   <div class="nav-container">
-    <nav>
-      <div class="nav-logo"><a href="Homepage.php"><img src="../img/logo.png" alt="Logo" /></a></div>
+     <nav>
+      <div class="nav-logo">
+        <a href="Homepage.php">
+          <img src="../img/logo.png" alt="Logo" />
+        </a>
+      </div>
+
       <div class="nav-bar">
         <ul>
           <li><a href="Homepage.php">Home</a></li>
@@ -23,9 +31,55 @@
           <li><a href="Contactus.php">Contact Us</a></li>
         </ul>
       </div>
+
       <div class="nav-button">
-        <button class="login-btn"><a href="./loginsignup/Adminlogin.php">Login</a></button>
-        <div class="ham-menu"><span></span><span></span><span></span></div>
+
+        <?php if (isset($_SESSION["user_id"])): ?>
+
+          <details class="profile-menu">
+            <summary>
+              <i class="fa-solid fa-circle-user"></i>
+              <?= htmlspecialchars($_SESSION["full_name"] ?? "My Account") ?>
+              <i class="fa-solid fa-chevron-down"></i>
+            </summary>
+
+            <div class="profile-dropdown">
+              <a href="../PHP/dashboard.php">
+                <i class="fa-solid fa-gauge"></i>
+                My Dashboard
+              </a>
+
+              <?php if (($_SESSION["role"] ?? "") === "student"): ?>
+                <a href="./loginsignup/Becomehost.php">
+                  <i class="fa-solid fa-user-plus"></i>
+                  Become a Host
+                </a>
+              <?php endif; ?>
+
+              <a href="../PHP/logout.php">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+              </a>
+            </div>
+          </details>
+
+        <?php else: ?>
+
+          <button class="login-btn">
+            <a href="./loginsignup/Adminlogin.php">Login</a>
+          </button>
+
+          <button class="login-btn">
+            <a href="./loginsignup/signup.php">Sign Up</a>
+          </button>
+
+        <?php endif; ?>
+
+        <div class="ham-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
       </div>
     </nav>
     <div class="off-screen-menu">

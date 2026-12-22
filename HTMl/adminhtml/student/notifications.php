@@ -111,6 +111,14 @@ if (!isset($_SESSION["user_id"]) || $_SESSION["role"] !== "student") {
                 </li>
 
                 <li>
+                    <a href="./eventhistory.php">
+                        <i class="fa-solid fa-clock-rotate-left"></i>
+                        Event History
+                    </a>
+                </li>
+
+                
+                <li>
                     <a href="./profile.php">
                         <i class="fa-solid fa-user"></i>
                         Profile
